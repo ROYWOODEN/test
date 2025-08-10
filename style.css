@@ -7,3 +7,9 @@ body {
 p {
     color: red;
 }
+.test {
+    background-color: gray;
+    color: rebeccapurple;
+    width: 100px;
+    height: 100px;
+}
